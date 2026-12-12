@@ -1,6 +1,6 @@
 # Hi there, I'm Juan 👋
 
-I'm a Software Engineer at [Puter](https://puter.com), based in Toronto, Canada 🇨🇦.
+I'm a Software Backend Engineer at [Nesto Group](https://nestogroup.ca/), based in Toronto, Canada 🇨🇦.
 
 I love building reliable, fast backend systems, the kind of work nobody notices because everything just works. Most of my career has been in fintech, helping banks move their core services to the cloud. These days I'm working on Puter's distributed file system and making it feel as fast as a native app.
 
