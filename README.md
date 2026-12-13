@@ -12,7 +12,8 @@ I love building reliable, fast backend systems, the kind of work nobody notices 
 ## 💼 Where I've worked
 | Role | Company | Highlights |
 |---|---|---|
-| **Software Engineer** *(current)* | [Puter](https://puter.com) | Node.js, distributed file system, performance |
+| Backend Software Engineer | [Nesto](https://nestogroup.ca/) | Go, GCP, Docker,  |
+| Software Engineer | [Puter](https://puter.com) | Node.js, distributed file system, performance |
 | Backend Software Engineer | SensorUp Inc. | AWS Lambda, S3, DynamoDB, GraphQL, DuckDB |
 | Back End Developer | Lulo Bank | Node.js, TypeScript, Java 11, Spring Boot, Step Functions, CircleCI |
 | Back End Developer | Banco de Occidente | Java, Spring, Docker, Jenkins, Terraform, SonarQube |
